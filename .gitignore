@@ -1,0 +1,18 @@
+# 忽略敏感的 Telegram Session 文件
+*.session
+*.session-journal
+
+# 忽略包含 API Key 的个人配置
+config.json
+my_account.json
+
+# 忽略运行结果和缓存
+chat_records/
+downloads/
+logs/
+__pycache__/
+*.pyc
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
